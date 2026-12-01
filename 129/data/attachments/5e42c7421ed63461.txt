@@ -1,0 +1,12 @@
+08:24:20 | INFO    | ┌── 开始 test_order_with_exact_stock
+08:24:20 | INFO    | → POST http://127.0.0.1:8000/api/v1/stock
+08:24:20 | INFO    | ← 200 2ms
+08:24:20 | INFO    | → POST http://127.0.0.1:8000/api/v1/stock
+08:24:20 | INFO    | ← 200 2ms
+08:24:20 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+08:24:20 | INFO    | ← 201 1ms
+08:24:20 | INFO    | → GET http://127.0.0.1:8000/api/v1/stock/SKU-AUTO-1796113460883975
+08:24:20 | INFO    | ← 200 2ms
+08:24:20 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+08:24:20 | INFO    | ← 409 2ms
+08:24:20 | INFO    | └── 结束 test_order_with_exact_stock

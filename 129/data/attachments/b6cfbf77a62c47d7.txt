@@ -1,0 +1,10 @@
+08:24:20 | INFO    | ┌── 开始 test_vertical_privilege
+08:24:20 | INFO    | → POST http://127.0.0.1:8000/api/v1/users
+08:24:20 | INFO    | ← 201 9ms
+08:24:20 | INFO    | → DELETE http://127.0.0.1:8000/api/v1/users/3
+08:24:20 | INFO    | ← 403 3ms
+08:24:20 | INFO    | → GET http://127.0.0.1:8000/api/v1/users/3
+08:24:20 | INFO    | ← 200 3ms
+08:24:20 | INFO    | → DELETE http://127.0.0.1:8000/api/v1/users/3
+08:24:20 | INFO    | ← 200 2ms
+08:24:20 | INFO    | └── 结束 test_vertical_privilege
