@@ -1,0 +1,10 @@
+00:44:07 | INFO    | ┌── 开始 test_illegal_pay_after_cancelled
+00:44:07 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+00:44:07 | INFO    | ← 201 4ms
+00:44:07 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17964314470008/cancel
+00:44:07 | INFO    | ← 200 2ms
+00:44:07 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17964314470008/pay
+00:44:07 | INFO    | ← 409 2ms
+00:44:07 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17964314470008
+00:44:07 | INFO    | ← 200 6ms
+00:44:07 | INFO    | └── 结束 test_illegal_pay_after_cancelled
