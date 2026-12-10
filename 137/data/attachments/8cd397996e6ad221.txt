@@ -1,0 +1,12 @@
+07:25:11 | INFO    | ┌── 开始 test_same_key_creates_single_order
+07:25:11 | INFO    | → POST http://127.0.0.1:8000/api/v1/stock
+07:25:11 | INFO    | ← 200 5ms
+07:25:11 | INFO    | → GET http://127.0.0.1:8000/api/v1/stock/SKU-AUTO-1796887511987715
+07:25:11 | INFO    | ← 200 2ms
+07:25:12 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+07:25:12 | INFO    | ← 201 4ms
+07:25:12 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+07:25:12 | INFO    | ← 201 5ms
+07:25:12 | INFO    | → GET http://127.0.0.1:8000/api/v1/stock/SKU-AUTO-1796887511987715
+07:25:12 | INFO    | ← 200 3ms
+07:25:12 | INFO    | └── 结束 test_same_key_creates_single_order

@@ -1,0 +1,10 @@
+07:25:11 | INFO    | ┌── 开始 test_cannot_read_others_order
+07:25:11 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+07:25:11 | INFO    | ← 201 4ms
+07:25:12 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17968875110013
+07:25:12 | INFO    | ← 403 2ms
+07:25:12 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17968875110013
+07:25:12 | INFO    | ← 200 3ms
+07:25:12 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17968875110013/cancel
+07:25:12 | INFO    | ← 200 2ms
+07:25:12 | INFO    | └── 结束 test_cannot_read_others_order

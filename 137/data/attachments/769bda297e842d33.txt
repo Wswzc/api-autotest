@@ -1,0 +1,63 @@
+GET http://127.0.0.1:8000/api/v1/users
+请求头: {"User-Agent": "python-requests/2.32.3", "Accept-Encoding": "gzip, deflate", "Accept": "*/*", "Connection": "keep-alive", "Authorization": "Bearer ***"}
+查询参数: {'page': 1, 'size': 100}
+请求体: 无
+------------------------------------------------------------
+状态码: 200    耗时: 3ms
+响应体:
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "total": 5,
+    "page": 1,
+    "size": 100,
+    "items": [
+      {
+        "id": 1,
+        "username": "admin",
+        "email": "admin@test.com",
+        "age": null,
+        "role": "admin",
+        "status": 1,
+        "created_at": 1796887510
+      },
+      {
+        "id": 2,
+        "username": "user_b",
+        "email": "userb@test.com",
+        "age": null,
+        "role": "user",
+        "status": 1,
+        "created_at": 1796887510
+      },
+      {
+        "id": 15,
+        "username": "auto_1796887512268363",
+        "email": "updated_1796887512302187@example.com",
+        "age": 30,
+        "role": "user",
+        "status": 1,
+        "created_at": 1796887512
+      },
+      {
+        "id": 16,
+        "username": "auto_1796887512298221",
+        "email": "auto_1796887512298678@example.com",
+        "age": 42,
+        "role": "user",
+        "status": 1,
+        "created_at": 1796887512
+      },
+      {
+        "id": 17,
+        "username": "auto_1796887512307756",
+        "email": "auto_1796887512307851@example.com",
+        "age": 57,
+        "role": "user",
+        "status": 1,
+        "created_at": 1796887512
+      }
+    ]
+  }
+}
