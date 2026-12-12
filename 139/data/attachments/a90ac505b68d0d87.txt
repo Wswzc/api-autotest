@@ -1,0 +1,9 @@
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | 主 账号登录成功，token 已缓存至会话级
+09:14:52 | INFO    | ┌── 开始 test_create_order[\u6b63\u5e38\u4e0b\u5355\u5355\u4ef6]
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+09:14:52 | INFO    | ← 201 2ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17970668920006/cancel
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | └── 结束 test_create_order[\u6b63\u5e38\u4e0b\u5355\u5355\u4ef6]

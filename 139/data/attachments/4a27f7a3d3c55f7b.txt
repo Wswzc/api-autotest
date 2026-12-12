@@ -1,0 +1,10 @@
+09:14:52 | INFO    | ┌── 开始 test_illegal_finish_without_pay
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+09:14:52 | INFO    | ← 201 1ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17970668920012/finish
+09:14:52 | INFO    | ← 409 3ms
+09:14:52 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17970668920012
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17970668920012/cancel
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | └── 结束 test_illegal_finish_without_pay

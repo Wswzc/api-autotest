@@ -1,0 +1,8 @@
+09:14:52 | INFO    | ┌── 开始 test_duplicate_username
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/users
+09:14:52 | INFO    | ← 201 2ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/users
+09:14:52 | INFO    | ← 409 3ms
+09:14:52 | INFO    | → DELETE http://127.0.0.1:8000/api/v1/users/13
+09:14:52 | INFO    | ← 200 5ms
+09:14:52 | INFO    | └── 结束 test_duplicate_username

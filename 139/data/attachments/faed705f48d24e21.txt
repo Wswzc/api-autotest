@@ -1,0 +1,12 @@
+09:14:52 | INFO    | ┌── 开始 test_legal_transition_pay_then_finish
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+09:14:52 | INFO    | ← 201 2ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17970668920011/pay
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17970668920011/finish
+09:14:52 | INFO    | ← 200 1ms
+09:14:52 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17970668920011
+09:14:52 | INFO    | ← 200 1ms
+09:14:52 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17970668920011
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | └── 结束 test_legal_transition_pay_then_finish

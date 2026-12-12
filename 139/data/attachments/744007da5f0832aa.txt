@@ -1,0 +1,10 @@
+09:14:52 | INFO    | ┌── 开始 test_token_invalid_after_logout
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+09:14:52 | INFO    | ← 200 2ms
+09:14:52 | INFO    | → GET http://127.0.0.1:8000/api/v1/users
+09:14:52 | INFO    | ← 200 1ms
+09:14:52 | INFO    | → POST http://127.0.0.1:8000/api/v1/logout
+09:14:52 | INFO    | ← 200 1ms
+09:14:52 | INFO    | → GET http://127.0.0.1:8000/api/v1/users
+09:14:52 | INFO    | ← 401 1ms
+09:14:52 | INFO    | └── 结束 test_token_invalid_after_logout
