@@ -1,0 +1,8 @@
+13:45:28 | INFO    | ┌── 开始 test_create_then_query
+13:45:28 | INFO    | → POST http://127.0.0.1:8000/api/v1/users
+13:45:28 | INFO    | ← 201 2ms
+13:45:28 | INFO    | → GET http://127.0.0.1:8000/api/v1/users/9
+13:45:28 | INFO    | ← 200 5ms
+13:45:28 | INFO    | → DELETE http://127.0.0.1:8000/api/v1/users/9
+13:45:28 | INFO    | ← 200 3ms
+13:45:28 | INFO    | └── 结束 test_create_then_query
