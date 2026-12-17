@@ -1,0 +1,8 @@
+21:53:15 | INFO    | ┌── 开始 test_update_to_duplicate_email
+21:53:15 | INFO    | → POST http://127.0.0.1:8000/api/v1/users
+21:53:15 | INFO    | ← 201 5ms
+21:53:15 | INFO    | → PUT http://127.0.0.1:8000/api/v1/users/17
+21:53:15 | INFO    | ← 409 7ms
+21:53:15 | INFO    | → DELETE http://127.0.0.1:8000/api/v1/users/17
+21:53:15 | INFO    | ← 200 2ms
+21:53:15 | INFO    | └── 结束 test_update_to_duplicate_email

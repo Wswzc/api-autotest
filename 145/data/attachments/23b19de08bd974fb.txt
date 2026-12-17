@@ -1,0 +1,14 @@
+21:53:14 | INFO    | ┌── 开始 test_stock_deducted_after_order
+21:53:14 | INFO    | → POST http://127.0.0.1:8000/api/v1/stock
+21:53:14 | INFO    | ← 200 2ms
+21:53:14 | INFO    | → GET http://127.0.0.1:8000/api/v1/stock/SKU-AUTO-1797544394795772
+21:53:14 | INFO    | ← 200 3ms
+21:53:14 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+21:53:14 | INFO    | ← 201 4ms
+21:53:14 | INFO    | → GET http://127.0.0.1:8000/api/v1/stock/SKU-AUTO-1797544394795772
+21:53:14 | INFO    | ← 200 3ms
+21:53:14 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17975443940004/cancel
+21:53:14 | INFO    | ← 200 2ms
+21:53:14 | INFO    | → GET http://127.0.0.1:8000/api/v1/stock/SKU-AUTO-1797544394795772
+21:53:14 | INFO    | ← 200 3ms
+21:53:14 | INFO    | └── 结束 test_stock_deducted_after_order
