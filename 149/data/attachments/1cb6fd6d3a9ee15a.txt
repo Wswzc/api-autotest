@@ -1,0 +1,11 @@
+00:10:45 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+00:10:45 | INFO    | ← 200 3ms
+00:10:45 | INFO    | 主 账号登录成功，token 已缓存至会话级
+00:10:45 | INFO    | ┌── 开始 test_legal_transition_cancel
+00:10:45 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+00:10:45 | INFO    | ← 201 4ms
+00:10:45 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17978982450002/cancel
+00:10:45 | INFO    | ← 200 3ms
+00:10:45 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17978982450002
+00:10:45 | INFO    | ← 200 2ms
+00:10:45 | INFO    | └── 结束 test_legal_transition_cancel
