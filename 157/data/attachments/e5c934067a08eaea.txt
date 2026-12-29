@@ -1,0 +1,14 @@
+23:13:26 | INFO    | ┌── 开始 test_cannot_operate_others_order
+23:13:26 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders
+23:13:26 | INFO    | ← 201 2ms
+23:13:26 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17985860060014/pay
+23:13:26 | INFO    | ← 403 4ms
+23:13:26 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17985860060014/cancel
+23:13:26 | INFO    | ← 403 5ms
+23:13:26 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17985860060014
+23:13:26 | INFO    | ← 200 5ms
+23:13:26 | INFO    | → GET http://127.0.0.1:8000/api/v1/orders/NO17985860060014
+23:13:26 | INFO    | ← 200 5ms
+23:13:26 | INFO    | → POST http://127.0.0.1:8000/api/v1/orders/NO17985860060014/cancel
+23:13:26 | INFO    | ← 200 5ms
+23:13:26 | INFO    | └── 结束 test_cannot_operate_others_order
