@@ -1,0 +1,10 @@
+23:21:39 | INFO    | ┌── 开始 test_account_lock_after_repeated_failures
+23:21:39 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+23:21:39 | INFO    | ← 401 3ms
+23:21:40 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+23:21:40 | INFO    | ← 401 3ms
+23:21:40 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+23:21:40 | INFO    | ← 401 3ms
+23:21:40 | INFO    | → POST http://127.0.0.1:8000/api/v1/login
+23:21:40 | INFO    | ← 423 5ms
+23:21:40 | INFO    | └── 结束 test_account_lock_after_repeated_failures
